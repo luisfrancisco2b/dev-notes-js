@@ -111,6 +111,17 @@ function toggleFixNote(id) {
     showNotes()
 }
 
+// deleteNote function
+function deleteNote(id, element) {
+
+    const notes = getNotes().filter((note) => note.id !== id)
+
+    saveNotes(notes)
+
+    notesContainer.removeChild(element)
+
+}
+
 // Local storage
 
 function getNotes() {
