@@ -68,10 +68,20 @@ function createNote(id, content, fixed) {
 
     element.appendChild(textarea)
 
+    // Pin icon
     const pinIcon = document.createElement("i")
     pinIcon.classList.add(...["bi", "bi-pin"])
-
     element.appendChild(pinIcon)
+
+    // Delete icon
+    const deleteIcon = document.createElement("i")
+    deleteIcon.classList.add(...["bi", "bi-x-lg"])
+    element.appendChild(deleteIcon)
+
+    // Duplicate icon
+    const duplicateIcon = document.createElement("i")
+    duplicateIcon.classList.add(...["bi", "bi-file-earmark-plus"])
+    element.appendChild(duplicateIcon)
 
     // Element events
     element.querySelector(".bi-pin").addEventListener("click", () => toggleFixNote(id))
