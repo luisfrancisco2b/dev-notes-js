@@ -86,6 +86,10 @@ function createNote(id, content, fixed) {
     // Element events
     element.querySelector(".bi-pin").addEventListener("click", () => toggleFixNote(id))
 
+    element.querySelector(".bi-x-lg").addEventListener("click", () => {
+        deleteNote(id, element)
+    })
+
     if (fixed) {
         element.classList.add("fixed")
     }
