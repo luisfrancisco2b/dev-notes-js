@@ -8,11 +8,20 @@ const addNoteBtn = document.querySelector(".add-note")
 // Show notes function
 function showNotes() {
 
+    cleanNotes()
+
     getNotes().forEach((note) => {
         const noteElement = createNote(note.id, note.content, note.fixed)
 
         notesContainer.appendChild(noteElement)
     })
+
+}
+
+// Clean notes function
+function cleanNotes() {
+
+    notesContainer.replaceChildren([])
 
 }
 
