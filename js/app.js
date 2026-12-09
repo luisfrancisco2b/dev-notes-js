@@ -93,6 +93,12 @@ function createNote(id, content, fixed) {
         deleteNote(id, element)
     })
 
+    element.querySelector(".bi-file-earmark-plus").addEventListener("click", () => {
+
+        copyNote(id)
+
+    })
+
     if (fixed) {
         element.classList.add("fixed")
     }
