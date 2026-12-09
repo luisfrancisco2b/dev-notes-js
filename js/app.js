@@ -135,7 +135,7 @@ function copyNote(id) {
 
     const notes = getNotes()
 
-    const targetNote = notes.filter((note) => note.id === id)
+    const targetNote = notes.filter((note) => note.id === id)[0]
 
     const noteObject = {
         id: generateId(),
