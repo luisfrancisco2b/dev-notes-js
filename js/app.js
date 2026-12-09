@@ -84,8 +84,11 @@ function createNote(id, content, fixed) {
     element.appendChild(duplicateIcon)
 
     // Element events
+
+    // Bi-pin icon event
     element.querySelector(".bi-pin").addEventListener("click", () => toggleFixNote(id))
 
+    // Bi-x-lg icon event
     element.querySelector(".bi-x-lg").addEventListener("click", () => {
         deleteNote(id, element)
     })
