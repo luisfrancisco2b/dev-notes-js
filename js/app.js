@@ -32,7 +32,7 @@ function addNote() {
 
     // Note object
     const noteObject = {
-        id: GenerateId(),
+        id: generateId(),
         content: noteInput.value,
         fixed: false,
     }
@@ -49,7 +49,7 @@ function addNote() {
 }
 
 // Generate Id function
-function GenerateId() {
+function generateId() {
     return Math.floor(Math.random() * 5000)
 }
 
@@ -129,6 +129,27 @@ function deleteNote(id, element) {
 
     notesContainer.removeChild(element)
 
+}
+
+function copyNote(id) {
+
+    const notes = getNotes()
+
+    const targetNote = notes.filter((note) => note.id === id)
+
+    const noteObject = {
+        id: generateId(),
+        content: targetNote.content,
+        fixed: false,
+    }
+
+    const noteElement = createNote(noteObject.id, noteObject.content, noteObject.fixed)
+
+    notesContainer.appendChild(noteElement)
+
+    notes.push(noteObject)
+
+    saveNotes(notes)
 }
 
 // Local storage
