@@ -93,6 +93,7 @@ function createNote(id, content, fixed) {
         deleteNote(id, element)
     })
 
+    // Bi-file-earmark-plus icon event
     element.querySelector(".bi-file-earmark-plus").addEventListener("click", () => {
 
         copyNote(id)
@@ -131,6 +132,7 @@ function deleteNote(id, element) {
 
 }
 
+// copyNote function
 function copyNote(id) {
 
     const notes = getNotes()
@@ -153,7 +155,6 @@ function copyNote(id) {
 }
 
 // Local storage
-
 function getNotes() {
 
     const notes = JSON.parse(localStorage.getItem("notes") || "[]")
