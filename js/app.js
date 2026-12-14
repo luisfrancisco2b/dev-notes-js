@@ -102,7 +102,7 @@ function createNote(id, content, fixed) {
 
     element.querySelector(textarea).addEventListener("keyup", (e) => {
 
-        const noteElement = e.target.value
+        const noteContent = e.target.value
 
         updateNote(id, noteContent)
 
