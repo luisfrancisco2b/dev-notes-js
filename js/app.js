@@ -21,7 +21,7 @@ function showNotes() {
 // Clean notes function
 function cleanNotes() {
 
-    notesContainer.replaceChildren([])
+    notesContainer.replaceChildren()
 
 }
 
@@ -37,7 +37,7 @@ function addNote() {
         fixed: false,
     }
 
-    const noteElement = createNote(noteObject.id, noteObject.content)
+    const noteElement = createNote(noteObject.id, noteObject.content, noteObject.fixed)
 
     notesContainer.appendChild(noteElement)
 
@@ -97,6 +97,14 @@ function createNote(id, content, fixed) {
     element.querySelector(".bi-file-earmark-plus").addEventListener("click", () => {
 
         copyNote(id)
+
+    })
+
+    element.querySelector(textarea).addEventListener("keyup", (e) => {
+
+        const noteElement = e.target.value
+
+        updateNote(id, noteContent)
 
     })
 
