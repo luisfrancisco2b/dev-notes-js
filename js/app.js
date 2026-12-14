@@ -83,6 +83,7 @@ function createNote(id, content, fixed) {
     duplicateIcon.classList.add(...["bi", "bi-file-earmark-plus"])
     element.appendChild(duplicateIcon)
 
+
     // Element events
 
     // Bi-pin icon event
@@ -100,7 +101,7 @@ function createNote(id, content, fixed) {
 
     })
 
-    element.querySelector(textarea).addEventListener("keyup", (e) => {
+    element.querySelector("textarea").addEventListener("keyup", (e) => {
 
         const noteContent = e.target.value
 
@@ -160,6 +161,17 @@ function copyNote(id) {
     notes.push(noteObject)
 
     saveNotes(notes)
+}
+function updateNote(id, newContent) {
+
+    const notes = getNotes()
+
+    const targetNote = notes.filter((note) => note.id === id)[0]
+
+    targetNote.content = newContent
+
+    saveNotes(notes)
+
 }
 
 // Local storage
