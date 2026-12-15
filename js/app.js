@@ -1,7 +1,11 @@
 // Elements
 const notesContainer = document.querySelector("#notes-container")
+
 const noteInput = document.querySelector("#note-content")
+
 const addNoteBtn = document.querySelector(".add-note")
+
+const seacrhInput = document.querySelector("#search-input")
 
 // Functions
 
@@ -196,6 +200,14 @@ function saveNotes(notes) {
 
 // Events
 addNoteBtn.addEventListener("click", () => addNote())
+
+seacrhInput.addEventListener("keyup", (e) => {
+
+    const search = e.target.value
+
+    searchNotes(search)
+
+})
 
 // Initialization
 showNotes()
