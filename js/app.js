@@ -101,6 +101,7 @@ function createNote(id, content, fixed) {
 
     })
 
+    // Textarea event for updating note content
     element.querySelector("textarea").addEventListener("keyup", (e) => {
 
         const noteContent = e.target.value
@@ -162,6 +163,8 @@ function copyNote(id) {
 
     saveNotes(notes)
 }
+
+// updateNote function
 function updateNote(id, newContent) {
 
     const notes = getNotes()
