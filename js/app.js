@@ -181,6 +181,15 @@ function updateNote(id, newContent) {
 
 }
 
+function searchNotes(search) {
+
+    const searchResults = getNotes().filter((note) => {
+        return note.content.includes(search)
+    })
+
+
+}
+
 // Local storage
 function getNotes() {
 
