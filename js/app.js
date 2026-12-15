@@ -233,5 +233,15 @@ seacrhInput.addEventListener("keyup", (e) => {
 
 })
 
+noteInput.addEventListener("keydown", (e) => {
+
+    if (e.key === "Enter") {
+        addNote()
+    }
+
+})
+
+
+
 // Initialization
 showNotes()
