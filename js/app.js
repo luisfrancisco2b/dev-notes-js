@@ -181,6 +181,7 @@ function updateNote(id, newContent) {
 
 }
 
+// searchNotes function
 function searchNotes(search) {
 
     const searchResults = getNotes().filter((note) => {
@@ -233,6 +234,7 @@ seacrhInput.addEventListener("keyup", (e) => {
 
 })
 
+// Keyup enter event
 noteInput.addEventListener("keydown", (e) => {
 
     if (e.key === "Enter") {
