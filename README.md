@@ -4,7 +4,7 @@ DevNotes is a lightweight note-taking app built with **HTML, CSS, and JavaScript
 
 ## 🖼️ Preview
 
-Screenshots are not included in the repository yet.
+![DevNotes desktop preview](./img/desktop-preview.png)
 
 ## ✨ Features
 
@@ -40,7 +40,6 @@ No package installation or build step is required. An internet connection is nee
 
 - [ ] Implement the CSV export button
 - [ ] Make the layout responsive for mobile screens
-- [ ] Add screenshots to the README
 
 ---
 
